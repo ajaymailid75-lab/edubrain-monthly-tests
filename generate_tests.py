@@ -5,7 +5,7 @@ import re
 import google.generativeai as genai
 
 genai.configure(api_key=os.environ["GEMINI_API_KEY"])
-model = genai.GenerativeModel("gemini-2.5-flash")
+model = genai.GenerativeModel("gemini-3.5-flash-lite")
 
 with open("sample_style.html", "r", encoding="utf-8") as f:
   template_html = f.read()
